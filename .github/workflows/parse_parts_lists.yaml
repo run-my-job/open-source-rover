@@ -1,13 +1,10 @@
 name: Parse parts lists
 
-on: 
-  pull_request:
-  push:
-    branches: [master, v2]
+on: push
 
 jobs:
   generate_md:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       contents: write
       pull-requests: write
